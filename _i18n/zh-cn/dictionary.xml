@@ -859,4 +859,9 @@
   <block id="e8d9a2142b0c7a1f3d2dc09902d6391b" category="inline-link-macro">查看 P16 补丁修复的错误列表</block>
   <block id="4c48453a05017f489f97fe11044140b5" category="paragraph"><block ref="839c9cf1c1e19f48d72f9cbebe658ee9" category="inline-link-macro-rx"></block>（需要登录NetApp支持站点）。</block>
   <block id="fb83bdf454bf964031306f46d967b051" category="paragraph">下表中显示的带宽与每个实例类型的记录 AWS 限制相匹配。这些限制与 Cloud Volumes ONTAP 可以提供的不完全一致。有关预期性能，请参阅<block ref="f9e25e1e3616de01564541c204317f8f" category="inline-link-rx"></block>。</block>
+  <block id="37f2682fe2c48d04188d6e9808301884" category="section-title">9.15.1 P20HF1（2026年11月2日）</block>
+  <block id="afd9db66a0590f8e8b253abed63059da" category="paragraph">9.15.1 P20HF1 补丁现已可用于所有云提供商的 Cloud Volumes ONTAP。此补丁与 9.15.1 的 ONTAP 修补程序兼容。</block>
+  <block id="8ad3eb5eca42a4379abc9f1c9a2f829a" category="paragraph">对于 Cloud Volumes ONTAP 系统，可能会提示您在控制台中升级到此修补程序。但是，仅当控制台代理版本为 4.12.0 或更高版本时，才支持此修补程序。如果控制台代理版本低于 4.12.0，请忽略此提示。</block>
+  <block id="08853958e0db62fd50058fd45b355d7a" category="inline-link-macro">Console 代理 4.12.0</block>
+  <block id="8e8b20b71032c4ee10ed609d1fc74995" category="paragraph"><block ref="8e8b20b71032c4ee10ed609d1fc74995" category="inline-link-macro-rx"></block></block>
 </blocks>
